@@ -24,6 +24,8 @@ class TestHomeyManager(unittest.TestCase):
         self.propriete1 = self.manager.ajouter_propriete(1, "maison de ville", 100.0)
         self.propriete2 = self.manager.ajouter_propriete(2, "Rooftop", 200.0)
         self.propriete3 = self.manager.ajouter_propriete(3, "Villa mer", 300.0)
+
+        
     
 
     # TODO: Tests pour ajouter_propriete()
